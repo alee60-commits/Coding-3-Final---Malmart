@@ -1660,7 +1660,8 @@ MonoBehaviour:
     PhoneTimeline: []
     eventIndex: 0
   legislatureGame:
-    LegislatureTimeline: []
+    LegislatureTimeline:
+    - {fileID: 11400000, guid: 4133e019810ba234e86a6d7673183f17, type: 2}
     legislatureManager: {fileID: 14643282}
     eventIndex: 0
   bombGame:

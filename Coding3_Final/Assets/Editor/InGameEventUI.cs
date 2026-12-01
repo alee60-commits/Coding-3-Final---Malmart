@@ -19,7 +19,7 @@ public class InGameEventUI : Editor
         groceryList = serializedObject.FindProperty("groceryList");
         LegislatureList = serializedObject.FindProperty("legislatureStack");
         npcSprite = serializedObject.FindProperty("NPCImage");
-        conditionalEvents = serializedObject.FindProperty("ToComplete");
+        conditionalEvents = serializedObject.FindProperty("CompletionKeys");
         additionalEvents = serializedObject.FindProperty("OnComplete");
     }
     public override void OnInspectorGUI()
@@ -37,8 +37,11 @@ public class InGameEventUI : Editor
             case EventType.NPC:
                 NPCMenu();
                 break;
-            case EventType.Conditional:
-                ConditionalMenu();
+            case EventType.Lock:
+                LockMenu();
+                break;
+            case EventType.Key:
+                KeyMenu();
                 break;
         }
 
@@ -95,8 +98,14 @@ public class InGameEventUI : Editor
         inspectedEvent.angryDamagePerSecond = EditorGUILayout.FloatField("Anger DPS: ", inspectedEvent.angryDamagePerSecond);
     }
 
-    private void ConditionalMenu()
+    private void LockMenu()
     {
+        inspectedEvent.npcType = (NPCType)EditorGUILayout.EnumPopup("Type:", inspectedEvent.npcType);
         EditorGUILayout.PropertyField(conditionalEvents, true);
+    }
+
+    private void KeyMenu()
+    {
+        inspectedEvent.NPCName = EditorGUILayout.TextField("Name:", inspectedEvent.NPCName);
     }
 }

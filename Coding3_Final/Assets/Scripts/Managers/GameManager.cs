@@ -58,7 +58,8 @@ public class GameManager : MonoBehaviour
     public Events events;
 
     public PlayerManager playerManager => GameObject.FindAnyObjectByType<PlayerManager>();
-    
+    private List<GameObject> activeLocks = new List<GameObject>();
+    private List<GameObject> earnedKeys = new List<GameObject>();
     private void Awake()
     {
         groceryGame.eventIndex = 0;
@@ -123,8 +124,8 @@ public class GameManager : MonoBehaviour
             case EventType.Wait:
                 CreateWaiter(current);
                 break;
-            case EventType.Conditional:
-                CreateConditional(current);
+            case EventType.Lock:
+                CreateLock(current);
                 break;
             case EventType.NPC:
                 switch (current.npcType)
@@ -157,9 +158,44 @@ public class GameManager : MonoBehaviour
         waitTimer.StartTimer();
     }
 
-    public void CreateConditional(InGameEvent current)
+    public void CreateLock(InGameEvent current)
     {
+        //We need - A list of lock gameobjects that get instantiated when this function is called.
+        //A list of all active locks that get added too when this is completed.
+        //A checkLock function that iterates through the activeLocks list and checks if their required keys are in the activeKeys list.
+        //If so, it calls the OnComplete event for that lock and removes it from the activeLocks list.
 
+        //A unique identifier for each lock and key so they can be matched up. (Must be connectable in inspector but dynamic)
+        //Probably a scriptable object that is connected to each key. The unique ID is just the random ID of the scriptable object.
+
+        GameObject Lock = new GameObject();
+        LockData lockData = Lock.AddComponent<LockData>();
+        lockData.SetRequiredKeys(current.CompletionKeys);
+        
+        lockData.OnComplete.AddListener(() => NPCCompleted(current.npcType));
+        lockData.OnComplete.AddListener(() => GameObject.Destroy(Lock));
+
+        activeLocks.Add(Lock);
+    }
+
+    public void CreateKey(InGameEvent current)
+    {
+        GameObject key = new GameObject();
+        KeyData keyData = key.AddComponent<KeyData>();
+        keyData.key = current;
+
+        earnedKeys.Add(key);
+    }
+
+    public void CheckActiveLocks()
+    {
+        foreach(GameObject Lock in activeLocks)
+        {
+            if(Lock.GetComponent<LockData>() != null)
+            {
+                Lock.GetComponent<LockData>().CheckKeys(earnedKeys);
+            }
+        }
     }
     public void NPCCompleted(NPCType completedType)
     {

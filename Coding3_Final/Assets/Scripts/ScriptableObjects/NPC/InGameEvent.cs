@@ -6,7 +6,8 @@ using UnityEngine.UI;
 public enum EventType
 {
     NPC,
-    Conditional,
+    Lock,
+    Key,
     Wait
 }
 public enum NPCType
@@ -44,7 +45,7 @@ public class InGameEvent : ScriptableObject
     public EventType eventType;
 
     //CONDITIONAL EVENT
-    public UnityEvent ToComplete;
+    public List<InGameEvent> CompletionKeys;
 
     //WAIT EVENT
     public float waitTime;
