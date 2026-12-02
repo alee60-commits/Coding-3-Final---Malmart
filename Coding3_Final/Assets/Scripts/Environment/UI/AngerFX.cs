@@ -13,14 +13,13 @@ public class AngerFX : MonoBehaviour
     private Vector3 Origin;
     private Vector3 Offset;
     private float AngerAmount;
-    private Color defaultColor;
+    [SerializeField] private Color defaultColor;
 
     private bool isShaking;
 
     private void Start()
     {
         if (TaskImage == null) return;
-        defaultColor = TaskImage.color;
         Origin = transform.position;
         Offset = Vector3.zero;
     }

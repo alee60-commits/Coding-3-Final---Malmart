@@ -5,4 +5,6 @@ public class PhoneButton : ScriptableObject
 {
     public string buttonName;
     public bool isActive;
+
+    public PhoneTarget address;
 }

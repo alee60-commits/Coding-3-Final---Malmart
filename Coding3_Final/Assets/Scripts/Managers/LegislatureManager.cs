@@ -19,7 +19,7 @@ public class LegislatureManager : MonoBehaviour
     {
         public GameManager gameManager;
         public NPCAnger angerManager;
-
+        
         public Transform SpawnPoint;
         public Transform canvasToParent;
     }
