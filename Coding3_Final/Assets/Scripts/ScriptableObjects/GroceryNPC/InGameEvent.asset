@@ -10,23 +10,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: KEYTEST
+  m_Name: InGameEvent
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
-  ToComplete:
-    m_PersistentCalls:
-      m_Calls: []
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
-  NPCImage: {fileID: 0}
-  groceryList: []
+  NPCName: FirstNPC
+  NPCImage: {fileID: 21300000, guid: 150e036730a43fd46a1c7b18d7841af3, type: 3}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: 9d57801025bb9c54092287fc8d17cf00, type: 2}
+    amount: 1
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  NPCFirstNodeName: FirstNPC
+  timeTillAngry: 50
+  angryDamagePerSecond: 50

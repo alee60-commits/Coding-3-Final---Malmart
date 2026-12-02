@@ -10,22 +10,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: LOCKTEST
+  m_Name: Monica
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
-  eventType: 1
-  CompletionKeys:
-  - {fileID: 11400000, guid: fdd34610bde623c45a22baafcfc4dd23, type: 2}
+  eventType: 0
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
-  NPCImage: {fileID: 0}
-  groceryList: []
+  NPCName: Monica
+  NPCImage: {fileID: 21300000, guid: ded02a55acdeb594faec345d6ec254ea, type: 3}
+  groceryList:
+  - groceryType: {fileID: 11400000, guid: f88483cdaa9a1ab45bd2f613232833df, type: 2}
+    amount: 5
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  NPCFirstNodeName: Monica
+  timeTillAngry: 50
+  angryDamagePerSecond: 50

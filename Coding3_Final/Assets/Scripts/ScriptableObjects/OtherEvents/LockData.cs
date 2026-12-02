@@ -4,8 +4,8 @@ using UnityEngine.Events;
 
 public class LockData : MonoBehaviour
 {
+    public UnityEvent OnComplete = new UnityEvent();
     public List<InGameEvent> requiredKeys;
-    public UnityEvent OnComplete;
     public void SetRequiredKeys(List<InGameEvent> newKeys)
     {
         if(newKeys != null)
