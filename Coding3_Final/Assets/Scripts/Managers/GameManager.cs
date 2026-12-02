@@ -72,6 +72,7 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         SendNPC(NPCType.Grocery);
+        SendNPC(NPCType.Legislature);
     }
     public void NextNPC(NPCType nextType)
     {
@@ -127,6 +128,9 @@ public class GameManager : MonoBehaviour
             case EventType.Lock:
                 CreateLock(current);
                 break;
+            case EventType.Key:
+                CreateKey(current);
+                break;
             case EventType.NPC:
                 switch (current.npcType)
                 {
@@ -169,6 +173,7 @@ public class GameManager : MonoBehaviour
         //Probably a scriptable object that is connected to each key. The unique ID is just the random ID of the scriptable object.
 
         GameObject Lock = new GameObject();
+        Lock.name = current.NPCName;
         LockData lockData = Lock.AddComponent<LockData>();
         lockData.SetRequiredKeys(current.CompletionKeys);
         
@@ -176,15 +181,18 @@ public class GameManager : MonoBehaviour
         lockData.OnComplete.AddListener(() => GameObject.Destroy(Lock));
 
         activeLocks.Add(Lock);
+        CheckActiveLocks();
     }
 
     public void CreateKey(InGameEvent current)
     {
         GameObject key = new GameObject();
+        key.name = current.name;
         KeyData keyData = key.AddComponent<KeyData>();
         keyData.key = current;
 
         earnedKeys.Add(key);
+        CheckActiveLocks();
     }
 
     public void CheckActiveLocks()
