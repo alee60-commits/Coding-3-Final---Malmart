@@ -9,6 +9,9 @@ TagManager:
   - MainCanvas
   - DialogueRunner
   - Grocery
+  - BombButton
+  - PhoneButton
+  - LegislatureRevealButton
   layers:
   - Default
   - TransparentFX

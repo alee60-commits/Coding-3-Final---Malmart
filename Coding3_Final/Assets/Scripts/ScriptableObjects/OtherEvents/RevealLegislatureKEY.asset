@@ -10,15 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: KEYTEST
+  m_Name: RevealLegislatureKEY
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
-  eventType: 0
-  ToComplete:
-    m_PersistentCalls:
-      m_Calls: []
+  eventType: 2
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
+  NPCName: RevealLegislature
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
@@ -26,7 +24,19 @@ MonoBehaviour:
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 766397194331552269, guid: 1123dc013e0145e4b99c2fdaafba7b68, type: 3}
+        m_TargetAssemblyTypeName: AditionalEventFunctionality, Assembly-CSharp
+        m_MethodName: UnlockLegislature
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   NPCFirstNodeName: 
   timeTillAngry: 0
   angryDamagePerSecond: 0

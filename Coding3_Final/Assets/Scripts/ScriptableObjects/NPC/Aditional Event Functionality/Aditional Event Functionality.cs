@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 public class AditionalEventFunctionality : MonoBehaviour
 {
     public static AditionalEventFunctionality instance;
@@ -22,5 +23,31 @@ public class AditionalEventFunctionality : MonoBehaviour
         if (pm == null) return;
 
         pm.SetWage(wage);
+    }
+
+    public void UnlockLegislature()
+    {
+        GameObject legislatureTab = GameObject.FindGameObjectWithTag("LegislatureRevealButton");
+        if (legislatureTab == null) return;
+
+        legislatureTab.GetComponent<Button>().interactable = true;
+        legislatureTab.GetComponent<Image>().enabled = true;
+    }
+
+    public void UnlockPhone()
+    {
+        GameObject phoneTab = GameObject.FindGameObjectWithTag("PhoneButton");
+        if (phoneTab == null) return;
+
+        phoneTab.SetActive(true);
+    }
+
+    public void UnlockBomb()
+    {
+        GameObject bombButton = GameObject.FindGameObjectWithTag("BombButton");
+        if (bombButton == null) return;
+
+        bombButton.GetComponent<Button>().interactable = true;
+        bombButton.GetComponent<Image>().enabled = true;
     }
 }
