@@ -41,7 +41,10 @@ public class DialogueManager : MonoBehaviour
     }
     public void DialogueComplete()
     {
-        groceryManager.CompleteDialogue();
+        if(groceryManager != null)
+        {
+            groceryManager.CompleteDialogue();
+        }
         dialogueRunner.Stop();
     }
 }
