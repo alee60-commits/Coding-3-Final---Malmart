@@ -37,9 +37,10 @@ public class AditionalEventFunctionality : MonoBehaviour
     public void UnlockPhone()
     {
         GameObject phoneTab = GameObject.FindGameObjectWithTag("PhoneButton");
+        Debug.Log("Phone Unlocked!");
         if (phoneTab == null) return;
-
-        phoneTab.SetActive(true);
+        phoneTab.GetComponent<Button>().interactable = true;
+        phoneTab.GetComponent<Image>().enabled = true;
     }
 
     public void UnlockBomb()

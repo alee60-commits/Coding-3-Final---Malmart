@@ -76,6 +76,8 @@ public class GameManager : MonoBehaviour
     {
         SendNPC(NPCType.Grocery);
         SendNPC(NPCType.Legislature);
+        SendNPC(NPCType.Phone);
+        //SendNPC(NPCType.Bomb);
     }
     public void NextNPC(NPCType nextType)
     {
@@ -221,6 +223,9 @@ public class GameManager : MonoBehaviour
                 SendNPC(NPCType.Grocery);
                 break;
             case NPCType.Phone:
+                phoneGame.PhoneTimeline[phoneGame.eventIndex].OnComplete?.Invoke();
+                NextNPC(NPCType.Phone);
+                SendNPC(NPCType.Phone);
                 break;
             case NPCType.Legislature:
                 legislatureGame.LegislatureTimeline[legislatureGame.eventIndex].OnComplete?.Invoke();
