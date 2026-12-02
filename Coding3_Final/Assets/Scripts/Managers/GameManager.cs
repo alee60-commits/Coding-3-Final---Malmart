@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     public struct PhoneGame
     {
         public List<InGameEvent> PhoneTimeline;
+        public PhoneManager phoneManager;
         public int eventIndex;
     }
     [Header("Phone Game")]
@@ -143,6 +144,7 @@ public class GameManager : MonoBehaviour
                         groceryGame.groceryManager.NewNPC(current);
                         break;
                     case NPCType.Phone:
+                        phoneGame.phoneManager.NewNPC(current);
                         break;
                     case NPCType.Legislature:
                         legislatureGame.legislatureManager.NewNPC(current);

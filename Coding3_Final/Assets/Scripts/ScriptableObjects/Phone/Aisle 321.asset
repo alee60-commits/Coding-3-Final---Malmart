@@ -10,7 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dac0f6869edf2584aaf7420d50fda568, type: 3}
-  m_Name: TestButton05
+  m_Name: Aisle 321
   m_EditorClassIdentifier: Assembly-CSharp::PhoneButton
-  buttonName: 
+  buttonName: Aisle 321
   isActive: 0
+  address: 2

@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
@@ -9,7 +10,14 @@ public class MapButton : MonoBehaviour
     public PhoneToggle pToggle;
     public PhoneButton buttonData;
 
+    private TextMeshProUGUI buttonText;
     public UnityEvent<string> clicked;
+
+    private void Awake()
+    {
+        buttonText = GetComponentInChildren<TextMeshProUGUI>();
+        buttonText.text = buttonData.buttonName;
+    }
     private void Start()
     {
         pToggle = FindAnyObjectByType<PhoneToggle>();

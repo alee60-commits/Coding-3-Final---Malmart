@@ -35,7 +35,11 @@ public enum PhoneTarget
 {
     FoodAisle,
     CarAisle,
-
+    Aisle321,
+    Aisle4,
+    MillitarySurplus,
+    Aisle6,
+    SadnessAisle
 }
 [CreateAssetMenu(fileName = "InGameEvent", menuName = "Scriptable Objects/InGameEvent")]
 public class InGameEvent : ScriptableObject
