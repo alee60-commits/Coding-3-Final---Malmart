@@ -78,14 +78,32 @@ title: Meat
 ---
 Caller: Hello? HELLO? Can you hear me? The slaughterhouse sector is making such a racket! Can you send someone to check on them?
 ===
-title: Massacre
+title: Belinda
 ---
-THEY’RE KILLING US! THE POLI- (Phone hangs up, you are unable to send dispachers)
+Belinda: PLEASE SEND HELP! THEY'RE BURNIN" EVERYTHING AROUND ME! ITS THE SECURITY, THEY'RE KILLIN' PEO- (The phone hangs up, you can not send dispachers)
 ===
 title: Noise Complaint
 ---
 Caller: Can I file a noise complaint, please? I live on aisle 690, and our next-door neighbors are causing a racket.
 ===
+
+title: Belinda
+---
+Your wife, Belinda, is leaning against the kitchen counter, reading a catalog of Malmart supplies. 
+
+Belinda: There’s my handsome Jerky, I’m so proud of you for gettin’ that promotion yesterday! What is that now, the 20th promotion you’ve gotten? I’ll never stop bein’ a proud jerky wife!
+    -> Thanks pumpkin, how you doin'
+    Belinda: Oh I'm fine, never much goin' on in the pencil sharpening sector these days, wish I had more options but they don't offer any promotions, and pencil sharpenin' is all I know how to do!
+    But anyway, at least you're getting our money up, maybe after a eight or so promotions you can get me that Malmart vest I've been wanting! It says here you can get them for 20% off with code COMPLY20!
+     ->		Alright, well we'll see about that.
+     Belinda: Well, I got some errands to run over in the 680 aisles. Good luck with your first day on the job! and remember to comply as well as you can. 
+     -> Bye honey buns.
+
+===
+
+
+
+
 
 
 
