@@ -1,4 +1,4 @@
-﻿title: FirstNPC
+title: FirstNPC
 ---
 Hello! I am the first NPC!
 Do you like apples?
@@ -54,6 +54,45 @@ Please come buy one... I need the commission.
     Rafi: How do you think you got that Malmart vest? 
     Rafi: It’s coming out of that paycheck!
 ===
+title: cat
+---
+Caller: Uhh… Hello? Hey, my cat got stuck on the top of the shelf in aisle 2709. Can you send some help, please?
+===
+title: Crash
+---
+Caller: I crashed my car into the garden tool sector! They are not happy; please send help!
+===
+title: broke
+---
+Caller: I don’t know who else to call… I got fired; I'm gonna die out here. Please help. 
+===
+title: killer
+---
+Caller: I killed an officer… I didn’t mean- I’m sorry- aisle 689.
+===
+title: Piggy
+---
+Malmart Police: Requesting backup for aisle 689; two officers shot.
+===
+title: Meat
+---
+Caller: Hello? HELLO? Can you hear me? The slaughterhouse sector is making such a racket! Can you send someone to check on them?
+===
+title: Massacre
+---
+THEY’RE KILLING US! THE POLI- (Phone hangs up, you are unable to send dispachers)
+===
+title: Noise Complaint
+---
+Caller: Can I file a noise complaint, please? I live on aisle 690, and our next-door neighbors are causing a racket.
+===
+
+
+
+
+
+
+
 
 title: General_Manager
 ---
