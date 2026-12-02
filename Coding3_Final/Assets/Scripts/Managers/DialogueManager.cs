@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using Yarn.Unity;
 using TMPro;
+using System.Collections;
 public class DialogueManager : MonoBehaviour
 {
     public DialogueRunner dialogueRunner;
@@ -29,9 +30,15 @@ public class DialogueManager : MonoBehaviour
 
         nameDisplay.text = data.NPCName;
         currentNPC = data;
-        dialogueRunner.StartDialogue(data.NPCFirstNodeName);
+        StartCoroutine(BufferStart(data));
     }
 
+    //Waits a frame to start a new dialogue in case the old one completes on the same frame.
+    private IEnumerator BufferStart(InGameEvent data)
+    {
+        yield return new WaitForSeconds(0.1f);
+        dialogueRunner.StartDialogue(data.NPCFirstNodeName);
+    }
     public void DialogueComplete()
     {
         groceryManager.CompleteDialogue();

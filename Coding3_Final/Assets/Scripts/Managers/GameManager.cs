@@ -120,7 +120,7 @@ public class GameManager : MonoBehaviour
                 break;
         }
     }
-
+   
     private void RouteEvent(InGameEvent current, NPCType target)
     {
         switch (current.eventType)

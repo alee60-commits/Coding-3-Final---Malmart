@@ -13,9 +13,7 @@ MonoBehaviour:
   m_Name: InGameEvent
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 2
-  ToComplete:
-    m_PersistentCalls:
-      m_Calls: []
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
   NPCName: 
