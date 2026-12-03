@@ -25,6 +25,7 @@ public class PhoneToggle : MonoBehaviour
 
     private void Update()
     {
+        /*
         if (clickable)
         {
             gameObject.GetComponent<Button>().enabled = true;
@@ -32,7 +33,7 @@ public class PhoneToggle : MonoBehaviour
         else
         {
             gameObject.GetComponent<Button>().enabled = false;
-        }
+        }*/
     }
 
     public void MovePanelUp()

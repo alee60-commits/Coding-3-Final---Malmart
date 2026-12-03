@@ -31,7 +31,7 @@ public class AditionalEventFunctionality : MonoBehaviour
         if (legislatureTab == null) return;
 
         legislatureTab.GetComponent<Button>().interactable = true;
-        legislatureTab.GetComponent<Image>().enabled = true;
+        legislatureTab.GetComponent<BoxCollider2D>().enabled = true;
     }
 
     public void UnlockPhone()

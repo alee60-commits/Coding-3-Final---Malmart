@@ -23,13 +23,6 @@ public class DialogueManager : MonoBehaviour
     }
     public void StartDialogue(InGameEvent data)
     {
-        Debug.Log("Dialogue Started!");
-        backgroundDisplay.enabled = true; 
-        nameDisplay.enabled = true;
-        textDisplay.enabled = true;
-
-        nameDisplay.text = data.NPCName;
-        currentNPC = data;
         StartCoroutine(BufferStart(data));
     }
 
@@ -37,6 +30,12 @@ public class DialogueManager : MonoBehaviour
     private IEnumerator BufferStart(InGameEvent data)
     {
         yield return new WaitForSeconds(0.1f);
+        backgroundDisplay.enabled = true; 
+        nameDisplay.enabled = true;
+        textDisplay.enabled = true;
+        nameDisplay.text = data.NPCName;
+        currentNPC = data;
+        Debug.Log("Dialogue Started!");
         dialogueRunner.StartDialogue(data.NPCFirstNodeName);
     }
     public void DialogueComplete()

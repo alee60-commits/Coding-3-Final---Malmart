@@ -22,12 +22,11 @@ public class MapButton : MonoBehaviour
     {
         pToggle = FindAnyObjectByType<PhoneToggle>();
         pToggle.panelOnScreen.AddListener(CheckClickable);
-        gameObject.GetComponent<Button>().onClick.AddListener(MapButtonClicked);
     }
 
     public void CheckClickable(bool isClickable)
     {
-        gameObject.GetComponent<Button>().enabled = isClickable;
+        //gameObject.GetComponent<Button>().enabled = isClickable;
     }
 
     public void MapButtonClicked()

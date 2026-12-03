@@ -24,24 +24,30 @@ public class PhoneManager : MonoBehaviour
     public References references;
 
     private PhoneTarget selectedTarget;
-    private void Awake()
+    public void Start()
     {
         for(int i = 0; i < references.allButtons.Count; i++)
         {
-            references.allButtons[i].GetComponent<Button>().onClick.AddListener(() => ButtonClicked(references.allButtons[i].GetComponent<MapButton>().buttonData.address));
+            int cashedIndex = i;
+            references.allButtons[cashedIndex].GetComponent<Button>().enabled = true;
+            references.allButtons[cashedIndex].GetComponent<Button>().onClick.AddListener(() => ButtonClicked(references.allButtons[cashedIndex].GetComponent<MapButton>().buttonData.address));
         }
     }
     public void NewNPC(InGameEvent newNPC)
     {
+        selectedTarget = newNPC.phoneTarget;
         references.PhoneButton.GetComponent<Button>().interactable = true;
         references.PhoneDialogue.StartDialogue(newNPC);
         events.OnNewNPC?.Invoke();
-        selectedTarget = newNPC.phoneTarget;
     }
+
     public void ButtonClicked(PhoneTarget target)
     {
         if(target == selectedTarget)
         {
+            Debug.Log("yay!");
+            references.PhoneButton.GetComponent<Button>().interactable = false;
+            references.gameManager.NPCCompleted(NPCType.Phone);
             events.OnCompletion?.Invoke();
         }
 

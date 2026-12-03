@@ -106,6 +106,7 @@ public class InGameEventUI : Editor
 
     private void KeyMenu()
     {
+        inspectedEvent.npcType = (NPCType)EditorGUILayout.EnumPopup("Type:", inspectedEvent.npcType);
         inspectedEvent.NPCName = EditorGUILayout.TextField("Name:", inspectedEvent.NPCName);
     }
 }

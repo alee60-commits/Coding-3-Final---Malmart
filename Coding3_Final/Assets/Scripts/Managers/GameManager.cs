@@ -22,6 +22,8 @@ public class GameManager : MonoBehaviour
         public List<InGameEvent> PhoneTimeline;
         public PhoneManager phoneManager;
         public int eventIndex;
+        [HideInInspector] public bool completed;
+
     }
     [Header("Phone Game")]
     public PhoneGame phoneGame;
@@ -32,6 +34,8 @@ public class GameManager : MonoBehaviour
         public List<InGameEvent> LegislatureTimeline;
         public LegislatureManager legislatureManager;
         public int eventIndex;
+        [HideInInspector] public bool completed;
+
     }
     [Header("Legislature Game")]
     public LegislatureGame legislatureGame;
@@ -43,6 +47,8 @@ public class GameManager : MonoBehaviour
 
         public BombManager bombManager;
         public int eventIndex;
+        [HideInInspector] public bool completed;
+
     }
     [Header("Bomb Game")]
     public BombGame bombGame;
@@ -69,8 +75,11 @@ public class GameManager : MonoBehaviour
         groceryGame.eventIndex = 0;
         groceryGame.completed = false;
         phoneGame.eventIndex = 0;
+        phoneGame.completed = false;
         legislatureGame.eventIndex = 0;
+        legislatureGame.completed = false;
         bombGame.eventIndex = 0;
+        bombGame.completed = false;
 
     }
     private void Start()
@@ -90,17 +99,32 @@ public class GameManager : MonoBehaviour
                 if (groceryGame.eventIndex >= groceryGame.GroceryTimeline.Count)
                 {
                     groceryGame.completed = true;
-                    events.OnGameWin?.Invoke();
+                    CheckWin();
                 }
                 break;
             case NPCType.Phone:
                 phoneGame.eventIndex++;
+                if (phoneGame.eventIndex >= phoneGame.PhoneTimeline.Count)
+                {
+                    phoneGame.completed = true;
+                    CheckWin();
+               }
                 break;
             case NPCType.Legislature:
                 legislatureGame.eventIndex++;
+                if (legislatureGame.eventIndex >= legislatureGame.LegislatureTimeline.Count)
+                {
+                    legislatureGame.completed = true;
+                    CheckWin();
+                }
                 break;
             case NPCType.Bomb:
                 bombGame.eventIndex++;
+                if (bombGame.eventIndex >= bombGame.BombTimeline.Count)
+                {
+                    bombGame.completed = true;
+                    CheckWin();
+                }
                 break;
         }
     }
@@ -141,15 +165,19 @@ public class GameManager : MonoBehaviour
                 switch (current.npcType)
                 {
                     case NPCType.Grocery:
+                        if (groceryGame.completed) break;
                         groceryGame.groceryManager.NewNPC(current);
                         break;
                     case NPCType.Phone:
+                        if (phoneGame.completed) break;
                         phoneGame.phoneManager.NewNPC(current);
                         break;
                     case NPCType.Legislature:
+                        if (legislatureGame.completed) break;
                         legislatureGame.legislatureManager.NewNPC(current);
                         break;
                     case NPCType.Bomb:
+                        if (bombGame.completed) break;
                         bombGame.bombManager.NewNPC(current);
                         break;
                 }
@@ -207,11 +235,20 @@ public class GameManager : MonoBehaviour
 
     public void CheckActiveLocks()
     {
-        foreach(GameObject Lock in activeLocks)
+        List<InGameEvent> earnedKeyEvents = new List<InGameEvent>();
+        for(int i = 0; i < earnedKeys.Count; i++)
+        {
+            if (earnedKeys[i].GetComponent<KeyData>() != null)
+            {
+                earnedKeyEvents.Add(earnedKeys[i].GetComponent<KeyData>().key);
+            }
+        }
+
+        foreach (GameObject Lock in activeLocks)
         {
             if(Lock.GetComponent<LockData>() != null)
             {
-                Lock.GetComponent<LockData>().CheckKeys(earnedKeys);
+                Lock.GetComponent<LockData>().CheckKeys(earnedKeyEvents);
             }
         }
     }
@@ -245,5 +282,13 @@ public class GameManager : MonoBehaviour
     public void InduceFail()
     {
         events.OnGameLose?.Invoke();
+    }
+
+    private void CheckWin()
+    {
+        if(groceryGame.completed && phoneGame.completed && legislatureGame.completed && bombGame.completed)
+        {
+            events.OnGameWin?.Invoke();
+        }
     }
 }

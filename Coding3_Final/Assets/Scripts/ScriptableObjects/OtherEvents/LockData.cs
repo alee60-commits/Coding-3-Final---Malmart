@@ -14,20 +14,18 @@ public class LockData : MonoBehaviour
         }
     }
 
-    public void CheckKeys(List<GameObject> allGatheredKeys)
+    public void CheckKeys(List<InGameEvent> allGatheredKeys)
     {
-        List<InGameEvent> completedKeys = new List<InGameEvent>();
-        completedKeys.AddRange(requiredKeys);
-        foreach (GameObject keyObject in allGatheredKeys)
+        bool allKeysFound = true;
+        foreach (InGameEvent key in requiredKeys)
         {
-            KeyData keyData = keyObject.GetComponent<KeyData>();
-            if (keyData != null && completedKeys.Contains(keyData.key))
+            if (!allGatheredKeys.Contains(key))
             {
-                completedKeys.Remove(keyData.key);
+                allKeysFound = false;
+                break;
             }
         }
-
-        if(completedKeys.Count <= 0)
+        if (allKeysFound)
         {
             OnComplete?.Invoke();
         }

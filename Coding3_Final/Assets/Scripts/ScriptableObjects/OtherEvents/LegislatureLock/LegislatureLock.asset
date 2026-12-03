@@ -15,8 +15,9 @@ MonoBehaviour:
   eventType: 1
   CompletionKeys:
   - {fileID: 11400000, guid: fdd34610bde623c45a22baafcfc4dd23, type: 2}
+  - {fileID: 11400000, guid: 0a3563f68b1b3f94d93801a51a124d67, type: 2}
   waitTime: 0
-  npcType: 0
+  npcType: 3
   NPCName: 
   NPCImage: {fileID: 0}
   groceryList: []
@@ -25,7 +26,19 @@ MonoBehaviour:
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 766397194331552269, guid: 1123dc013e0145e4b99c2fdaafba7b68, type: 3}
+        m_TargetAssemblyTypeName: AditionalEventFunctionality, Assembly-CSharp
+        m_MethodName: UnlockLegislature
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   NPCFirstNodeName: 
   timeTillAngry: 0
   angryDamagePerSecond: 0
