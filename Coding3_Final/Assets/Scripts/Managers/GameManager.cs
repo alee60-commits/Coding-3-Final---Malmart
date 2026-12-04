@@ -134,15 +134,19 @@ public class GameManager : MonoBehaviour
         switch (from)
         {
             case NPCType.Grocery:
+                if (groceryGame.completed) break;
                 RouteEvent(groceryGame.GroceryTimeline[groceryGame.eventIndex], from);
                 break;
             case NPCType.Phone:
+                if (phoneGame.completed) break;
                 RouteEvent(phoneGame.PhoneTimeline[phoneGame.eventIndex], from);
                 break;
             case NPCType.Legislature:
+                if (legislatureGame.completed) break;
                 RouteEvent(legislatureGame.LegislatureTimeline[legislatureGame.eventIndex], from);
                 break;
             case NPCType.Bomb:
+                if (bombGame.completed) break;
                 RouteEvent(bombGame.BombTimeline[bombGame.eventIndex], from);
                 break;
         }
@@ -214,7 +218,7 @@ public class GameManager : MonoBehaviour
         lockData.SetRequiredKeys(current.CompletionKeys);
         
         lockData.OnComplete.AddListener(() => NPCCompleted(current.npcType));
-        lockData.OnComplete.AddListener(() => GameObject.Destroy(Lock));
+        lockData.OnComplete.AddListener(() => RemoveLock(Lock));
 
         activeLocks.Add(Lock);
         CheckActiveLocks();
@@ -232,6 +236,14 @@ public class GameManager : MonoBehaviour
         CheckActiveLocks();
         NPCCompleted(current.npcType);
     }
+    public void RemoveLock(GameObject Lock)
+    {
+        if (activeLocks.Contains(Lock))
+        {
+            activeLocks.Remove(Lock);
+            GameObject.Destroy(Lock);
+        }
+    }
 
     public void CheckActiveLocks()
     {
@@ -244,34 +256,39 @@ public class GameManager : MonoBehaviour
             }
         }
 
-        foreach (GameObject Lock in activeLocks)
+        for(int i = 0; i < activeLocks.Count; i++)
         {
-            if(Lock.GetComponent<LockData>() != null)
+            if (activeLocks[i].GetComponent<LockData>() != null)
             {
-                Lock.GetComponent<LockData>().CheckKeys(earnedKeyEvents);
+                activeLocks[i].GetComponent<LockData>().CheckKeys(earnedKeyEvents);
             }
         }
+
     }
     public void NPCCompleted(NPCType completedType)
     {
         switch (completedType)
         {
             case NPCType.Grocery:
+                if (groceryGame.completed) break;
                 groceryGame.GroceryTimeline[groceryGame.eventIndex].OnComplete?.Invoke();
                 NextNPC(NPCType.Grocery);
                 SendNPC(NPCType.Grocery);
                 break;
             case NPCType.Phone:
+                if (phoneGame.completed) break;
                 phoneGame.PhoneTimeline[phoneGame.eventIndex].OnComplete?.Invoke();
                 NextNPC(NPCType.Phone);
                 SendNPC(NPCType.Phone);
                 break;
             case NPCType.Legislature:
+                if (legislatureGame.completed) break;
                 legislatureGame.LegislatureTimeline[legislatureGame.eventIndex].OnComplete?.Invoke();
                 NextNPC(NPCType.Legislature);
                 SendNPC(NPCType.Legislature);
                 break;
             case NPCType.Bomb:
+                if (bombGame.completed) break;
                 bombGame.BombTimeline[bombGame.eventIndex].OnComplete?.Invoke();
                 NextNPC(NPCType.Bomb);
                 SendNPC(NPCType.Bomb);

@@ -22,12 +22,13 @@ public class LegislatureToggleUp : MonoBehaviour, IPointerEnterHandler
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        Debug.Log("Entered");
         MoveLegislatureUp();
     }
 
     public void CheckPhone(bool isUp)
     {
-        gameObject.GetComponent<Image>().enabled = !isUp;
+        //gameObject.GetComponent<Image>().enabled = !isUp;
     }
     
     public void EnableUpToggle()

@@ -31,7 +31,6 @@ public class BombManager : MonoBehaviour
         ResetMinigame();
         references.angerManager.NewNPC(newNPC);
         targetPresses = newNPC.BombPressCount;
-        //references.dialogueManager.StartDialogue(newNPC);
         events.OnNewNPC?.Invoke();
     }
 

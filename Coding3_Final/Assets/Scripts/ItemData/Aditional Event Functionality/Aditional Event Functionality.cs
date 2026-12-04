@@ -30,15 +30,16 @@ public class AditionalEventFunctionality : MonoBehaviour
         GameObject legislatureTab = GameObject.FindGameObjectWithTag("LegislatureRevealButton");
         if (legislatureTab == null) return;
 
-        legislatureTab.GetComponent<Button>().interactable = true;
+        Debug.Log("Legislature Unlocked!");
+        legislatureTab.GetComponent<Image>().enabled = true;
         legislatureTab.GetComponent<BoxCollider2D>().enabled = true;
     }
 
     public void UnlockPhone()
     {
         GameObject phoneTab = GameObject.FindGameObjectWithTag("PhoneButton");
-        Debug.Log("Phone Unlocked!");
         if (phoneTab == null) return;
+        Debug.Log("Phone Unlocked!");
         phoneTab.GetComponent<Button>().interactable = true;
         phoneTab.GetComponent<Image>().enabled = true;
     }
