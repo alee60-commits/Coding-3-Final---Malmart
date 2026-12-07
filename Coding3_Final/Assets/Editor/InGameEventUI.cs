@@ -16,11 +16,16 @@ public class InGameEventUI : Editor
 
     private void OnEnable()
     {
+        serializedObject.Update();
         groceryList = serializedObject.FindProperty("groceryList");
         LegislatureList = serializedObject.FindProperty("legislatureStack");
         npcSprite = serializedObject.FindProperty("NPCImage");
         conditionalEvents = serializedObject.FindProperty("CompletionKeys");
         additionalEvents = serializedObject.FindProperty("OnComplete");
+    }
+    private void OnDisable()
+    {
+        serializedObject.ApplyModifiedProperties();
     }
     public override void OnInspectorGUI()
     {
