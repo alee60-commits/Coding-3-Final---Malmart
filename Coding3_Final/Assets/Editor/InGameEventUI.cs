@@ -12,16 +12,19 @@ public class InGameEventUI : Editor
     private SerializedProperty npcSprite;
     private SerializedProperty conditionalEvents;
     private SerializedProperty additionalEvents;
-
-
+    private SerializedProperty phoneTarget;
+    private SerializedProperty eventType;
     private void OnEnable()
     {
         serializedObject.Update();
         groceryList = serializedObject.FindProperty("groceryList");
+
         LegislatureList = serializedObject.FindProperty("legislatureStack");
         npcSprite = serializedObject.FindProperty("NPCImage");
         conditionalEvents = serializedObject.FindProperty("CompletionKeys");
         additionalEvents = serializedObject.FindProperty("OnComplete");
+        phoneTarget = serializedObject.FindProperty("phoneTarget");
+        eventType = serializedObject.FindProperty("eventType");
     }
     private void OnDisable()
     {
@@ -32,7 +35,7 @@ public class InGameEventUI : Editor
         serializedObject.Update();
         inspectedEvent = target as InGameEvent;
         GUILayout.Label("Event Type:");
-        inspectedEvent.eventType = (EventType)EditorGUILayout.EnumPopup(inspectedEvent.eventType);
+        EditorGUILayout.PropertyField(eventType, true);
         GUILayout.Space(20);
         switch (inspectedEvent.eventType)
         {
@@ -80,8 +83,7 @@ public class InGameEventUI : Editor
         }
         else if (inspectedEvent.npcType == NPCType.Phone)
         {
-            inspectedEvent.phoneTarget = (PhoneTarget)EditorGUILayout.EnumPopup("Target: ", inspectedEvent.phoneTarget);
-
+            EditorGUILayout.PropertyField(phoneTarget, true);
             GUILayout.Space(10);
             GUILayout.Label("Dialogue Data:", EditorStyles.boldLabel);
             inspectedEvent.NPCFirstNodeName = EditorGUILayout.TextField("NPC First Node Name: ", inspectedEvent.NPCFirstNodeName);
