@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
-  m_Name: DoesThisWork
+  m_Name: Poopy
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
   eventType: 0
   CompletionKeys: []
