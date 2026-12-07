@@ -15,16 +15,16 @@ MonoBehaviour:
   eventType: 0
   CompletionKeys: []
   waitTime: 0
-  npcType: 0
-  NPCName: 
+  npcType: 2
+  NPCName: piggy
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
-  phoneTarget: 0
+  phoneTarget: 5
   BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
+  NPCFirstNodeName: piggy
   timeTillAngry: 0
   angryDamagePerSecond: 0
