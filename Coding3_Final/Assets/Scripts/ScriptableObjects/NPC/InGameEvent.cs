@@ -55,12 +55,15 @@ public class InGameEvent : ScriptableObject
     public List<InGameEvent> CompletionKeys;
 
     //WAIT EVENT
+    [SerializeField]
     public float waitTime;
 
     //NPC STUFF
     [SerializeField]
     public NPCType npcType;
+    [SerializeField]
     public string NPCName;
+    [SerializeField]
     public Sprite NPCImage;
     [SerializeField]
     public List<GroceryOrder> groceryList;
@@ -71,14 +74,19 @@ public class InGameEvent : ScriptableObject
     [SerializeField]
     public PhoneTarget phoneTarget;
 
+    [SerializeField]
     public int BombPressCount;
+    [SerializeField]
     public UnityEvent OnComplete;
 
     //DIALOGUE STUFF
+    [SerializeField]
     public string NPCFirstNodeName;
 
     //PUNISHMENT STUFF
+    [SerializeField]
     public float timeTillAngry;
+    [SerializeField]
     public float angryDamagePerSecond;
 
 
