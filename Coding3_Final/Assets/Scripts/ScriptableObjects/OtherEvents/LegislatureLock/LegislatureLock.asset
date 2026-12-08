@@ -17,7 +17,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: fdd34610bde623c45a22baafcfc4dd23, type: 2}
   - {fileID: 11400000, guid: 0a3563f68b1b3f94d93801a51a124d67, type: 2}
   waitTime: 0
-  npcType: 3
+  npcType: 0
   NPCName: 
   NPCImage: {fileID: 0}
   groceryList: []

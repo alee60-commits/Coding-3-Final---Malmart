@@ -4,15 +4,22 @@ using UnityEditor;
 [CustomEditor(typeof(InGameEvent))]
 public class InGameEventUI : Editor
 {
+    [SerializeField]
     private InGameEvent inspectedEvent;
-
+    [SerializeField]
     private SerializedProperty groceryList;
+    [SerializeField]
     private SerializedProperty LegislatureList;
 
+    [SerializeField]
     private SerializedProperty npcSprite;
+    [SerializeField]
     private SerializedProperty conditionalEvents;
+    [SerializeField]
     private SerializedProperty additionalEvents;
+    [SerializeField]
     private SerializedProperty phoneTarget;
+    [SerializeField]
     private SerializedProperty eventType;
     private void OnEnable()
     {
