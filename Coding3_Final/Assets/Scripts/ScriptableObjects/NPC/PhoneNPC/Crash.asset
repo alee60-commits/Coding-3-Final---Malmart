@@ -16,7 +16,7 @@ MonoBehaviour:
   CompletionKeys: []
   waitTime: 0
   npcType: 2
-  NPCName: crash
+  NPCName: Caller
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
@@ -26,5 +26,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: crash
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2
