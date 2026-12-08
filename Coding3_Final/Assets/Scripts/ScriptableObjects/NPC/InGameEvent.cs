@@ -84,7 +84,6 @@ public class InGameEvent : ScriptableObject
     public string NPCFirstNodeName;
 
     //PUNISHMENT STUFF
-    [SerializeField]
     public float timeTillAngry;
     [SerializeField]
     public float angryDamagePerSecond;

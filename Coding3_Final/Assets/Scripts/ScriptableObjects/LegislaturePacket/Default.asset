@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8a11345c7ff03945819006afa51f5a0, type: 3}
   m_Name: Default
   m_EditorClassIdentifier: Assembly-CSharp::LegislaturePiece
-  name: Default
+  PieceName: Hello
   image: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
