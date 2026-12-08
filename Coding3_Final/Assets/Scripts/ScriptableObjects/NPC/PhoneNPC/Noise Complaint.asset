@@ -26,5 +26,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: noise
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2
