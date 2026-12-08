@@ -1895,7 +1895,6 @@ RectTransform:
   - {fileID: 357635194}
   - {fileID: 1257002626}
   - {fileID: 1504446815}
-  - {fileID: 1965885623}
   - {fileID: 622070287}
   - {fileID: 1086112269}
   m_Father: {fileID: 1674217930}
@@ -1940,7 +1939,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -821, y: -310.72104}
+  m_AnchoredPosition: {x: -808, y: -256}
   m_SizeDelta: {x: 200, y: 81.0086}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &622070288
@@ -2043,7 +2042,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 80.30754, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -5120,6 +5119,7 @@ RectTransform:
   m_Children:
   - {fileID: 660772077}
   - {fileID: 790279865}
+  - {fileID: 1965885623}
   - {fileID: 1822042069}
   - {fileID: 551958696}
   - {fileID: 1906196925}
@@ -5575,7 +5575,7 @@ GameObject:
   - component: {fileID: 1965885625}
   - component: {fileID: 1965885624}
   m_Layer: 5
-  m_Name: Image
+  m_Name: WageMonitor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5590,15 +5590,15 @@ RectTransform:
   m_GameObject: {fileID: 1965885622}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.819745, y: 2.819745, z: 2.819745}
+  m_LocalScale: {x: 2.8197448, y: 2.8197448, z: 2.8197448}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 551958696}
+  m_Father: {fileID: 1674217930}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -840, y: -301}
-  m_SizeDelta: {x: 204, y: 104.6208}
+  m_AnchoredPosition: {x: -917, y: -305}
+  m_SizeDelta: {x: 210.552, y: 176.008}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1965885624
 MonoBehaviour:
@@ -5613,14 +5613,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.10943389, g: 0.10943389, b: 0.10943389, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: ed2d8b1c360031f44bbdbc5b94f7f0bb, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
