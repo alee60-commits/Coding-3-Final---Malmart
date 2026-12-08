@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
-
+[System.Serializable]
 public enum EventType
 {
     NPC,
@@ -10,6 +10,7 @@ public enum EventType
     Key,
     Wait
 }
+[System.Serializable]
 public enum NPCType
 {
     Grocery,
@@ -44,34 +45,48 @@ public enum PhoneTarget
 [CreateAssetMenu(fileName = "InGameEvent", menuName = "Scriptable Objects/InGameEvent")]
 public class InGameEvent : ScriptableObject
 {
-    
+
     //Type of event
+    [SerializeField]
     public EventType eventType;
 
     //CONDITIONAL EVENT
+    [SerializeField]
     public List<InGameEvent> CompletionKeys;
 
     //WAIT EVENT
+    [SerializeField]
     public float waitTime;
 
     //NPC STUFF
+    [SerializeField]
     public NPCType npcType;
+    [SerializeField]
     public string NPCName;
+    [SerializeField]
     public Sprite NPCImage;
+    [SerializeField]
     public List<GroceryOrder> groceryList;
 
+    [SerializeField]
     public List<LegislatureOrder> legislatureStack;
 
+    [SerializeField]
     public PhoneTarget phoneTarget;
 
+    [SerializeField]
     public int BombPressCount;
+    [SerializeField]
     public UnityEvent OnComplete;
 
     //DIALOGUE STUFF
+    [SerializeField]
     public string NPCFirstNodeName;
 
     //PUNISHMENT STUFF
+    [SerializeField]
     public float timeTillAngry;
+    [SerializeField]
     public float angryDamagePerSecond;
 
 

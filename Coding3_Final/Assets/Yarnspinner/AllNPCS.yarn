@@ -9,15 +9,13 @@ title: Carl_Butts
 ---
 Carl: Can you check this stuff out please? And I need it for free. I have 200k on Martstragam
     -> I can't do that
-    Carl: …Excuse me? Do you know who the fuck I am? Do you know how many promotions it took me to get here?? Give me my free stuff, or I’ll talk to the higher-ups
-    -> Fine... Whatever (charge him anyway)
+    Carl: Do you know who the fuck I am? Do you know how many promotions it took me to get here??
+    -> Fine... Whatever (charge them anyway)
     Carl: Heh. That's what I thought.
 ===
 
 title: Monica
 ---
-Monica: (on the phone) Yeah, I got your damn groceries. 
-Monica: Hold on, I need to pay… '
 Monica: Aisle 129 residents are having a crazy food shortage. 
 Monica: Just drove 40 minutes for this stuff!
     -> How is there a shortage?
@@ -32,15 +30,12 @@ Chom: It’s probably hot outside.
 Chom: Maybe they’ll replicate the weather inside someday!
     -> Maybe.
     Chom: That's the spirit! 
-    -> Probably not 
-    Chom: Oh... That makes me sad. 
 ===
 title: Bigby
 ---
 Bigby: What a day. I’ve been in the strawberry sector just de-seeding all day. 
-My fingers are so cramped, alass thr higher-ups must have their seedless strawberries.
     -> Seedless strabwerries? 
-    Bigby: Yup, a co-worker told me it was for their banquet. But what do we know? 
+    Bigby: Yup, a co-worker told me it was for the higher-ups. They like their straberries seedless. 
     -> Sheesh
 ===
 title: Rafi
@@ -48,20 +43,44 @@ title: Rafi
 Rafi: Have you heard about the all-new item scanner for Malmart groceries? 
 They’re 50% off right now in the technology sector! 
 Please come buy one... I need the commission.
-    -> I'm not paying for that
-    Rafi: eye twitches Fine. I won’t be coming to this grocery sector again.
     -> Shouldn’t my manager give me that anyway? 
-    Rafi: All Malmart items are sold separately, silly! 
-    Rafi: How do you think you got that Malmart vest? 
-    Rafi: It’s coming out of that paycheck!
+    Rafi: All Malmart items are sold separately, silly!
+   
 ===
+
+title: Frustrated_Customer1
+---
+Amy: So... Tired... Haven't... Eaten...
+Amy: They... are starving us.
+
+===
+title: Frustrated_Customer2
+---
+Bobby: I'm sick and tired of this ceiling. They took the sky from us. 
+    -> The sky?
+    Bobby: I guess it was before your time.
+===
+title: Frustrated_Customer3
+---
+Pops: You're still working? What a fucking bootlicker
+    -> ...
+    Pops: People are fucking dying. Anyways, I need this bat. Hurry up!
+===
+
+title: Frustrated_Customer4
+---
+Come rebel with us! we can escape this place!
+    -> I can't.
+    If this fails... I blame you.
+===
+
 title: cat
 ---
-Caller: Uhh… Hello? Hey, my cat got stuck on the top of the shelf in aisle 2709. Can you send some help, please?
+Caller: Uhh… Hello? Hey, my cat got stuck on the top of the shelf in aisle 321. Can you send some help, please?
 ===
-title: Crash
+title: crash
 ---
-Caller: I crashed my car into the garden tool sector! They are not happy; please send help!
+Caller: I crashed my car into the car aisle! They are not happy; please send help!
 ===
 title: broke
 ---
@@ -69,21 +88,21 @@ Caller: I don’t know who else to call… I got fired; I'm gonna die out here. 
 ===
 title: killer
 ---
-Caller: I killed an officer… I didn’t mean- I’m sorry- aisle 689.
+Caller: I killed an officer… I didn’t mean- I’m sorry- aisle 6.
 ===
-title: Piggy
+title: piggy
 ---
-Malmart Police: Requesting backup for aisle 689; two officers shot.
+Malmart Police: Requesting backup for aisle 6; two officers shot.
 ===
-title: Meat
+title: meat
 ---
-Caller: Hello? HELLO? Can you hear me? The slaughterhouse sector is making such a racket! Can you send someone to check on them?
+Caller: Hello? HELLO? Can you hear me? The food sector is making such a racket! Can you send someone to check on them?
 ===
-title: Belinda_2
+title: belindaa
 ---
-Belinda: PLEASE SEND HELP! THEY'RE BURNIN" EVERYTHING AROUND ME! ITS THE SECURITY, THEY'RE KILLIN' PEO- (The phone hangs up, you can not send dispachers)
+Belinda: PLEASE SEND HELP! THEY'RE BURNIN" EVERYTHING AROUND ME! ITS THE SECURITY, THEY'RE KILLIN's PEO- (The phone hangs up, you can not send dispachers)
 ===
-title: Noise_Complaint
+title: noise
 ---
 Caller: Can I file a noise complaint, please? I live on aisle 690, and our next-door neighbors are causing a racket.
 ===
@@ -101,6 +120,7 @@ Belinda: There’s my handsome Jerky, I’m so proud of you for gettin’ that p
      -> Bye honey buns.
 
 ===
+
 
 title: General_Manager
 ---
@@ -121,7 +141,26 @@ Don't fuck up!
 *salutes*
 ===
 
-title: Phone_Test
+title: Phone_Promotion
 ---
-Please Press Aisle 6 for me!
+Jerky, your performance has been...
+Average. 
+But we need you, you've been promoted.
+Here's a phone, use it. Answer calls.
+Don't forget to keep checking groceries out for your customers.
+Understood?
+    -> Yes
+    Don't talk back at me unless you want to lose your job.    
+===
+
+title: Legislature_Promotion
+---
+Jerky...
+This is your boss calling. Not the general manager, we're the higher ups.
+We're calling to let you know that your manager - and a few other of your peers - had to be... Eradicated. 
+We're offering you a promotion. If you can keep up the work, We'll have no choice but to make you General Manager. 
+Here, it's a stack of legislature. It's in your hands now. 
+Understood?
+    -> ...
+That's right. Back to work now. 
 ===
