@@ -9,6 +9,7 @@ public class WageReader : MonoBehaviour
     public PlayerManager playerManager => GameObject.FindAnyObjectByType<PlayerManager>();
     public void Update()
     {
-        textDisplay.text = AdditionalText + playerManager.GetWage().ToString();
+        float wage = playerManager.GetWage();
+        textDisplay.text = AdditionalText + (Mathf.Floor(wage*100f) / 100f).ToString();
     }
 }

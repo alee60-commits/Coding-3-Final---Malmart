@@ -12,15 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
   m_Name: SetMaxWage
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
-  eventType: 2
-  ToComplete:
-    m_PersistentCalls:
-      m_Calls: []
+  eventType: 3
+  CompletionKeys: []
   waitTime: 0
   npcType: 0
   NPCName: 
   NPCImage: {fileID: 0}
   groceryList: []
+  legislatureStack: []
+  phoneTarget: 0
+  BombPressCount: 0
   OnComplete:
     m_PersistentCalls:
       m_Calls:
