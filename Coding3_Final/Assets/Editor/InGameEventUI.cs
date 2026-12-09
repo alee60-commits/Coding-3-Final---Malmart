@@ -67,6 +67,7 @@ public class InGameEventUI : Editor
 
     private void WaitMenu()
     {
+        inspectedEvent.npcType = (NPCType)EditorGUILayout.EnumPopup("Type:", inspectedEvent.npcType);
         inspectedEvent.waitTime = EditorGUILayout.FloatField("Time to Wait:", inspectedEvent.waitTime);
     }
 
