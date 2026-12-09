@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5725fc18dc296bd469b18c2a0e4c3bdf, type: 3}
   m_Name: KEY_UnlockPhone
   m_EditorClassIdentifier: Assembly-CSharp::InGameEvent
-  eventType: 0
+  eventType: 2
   CompletionKeys: []
   waitTime: 0
   npcType: 0
