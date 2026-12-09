@@ -22,7 +22,7 @@ MonoBehaviour:
   - groceryType: {fileID: 11400000, guid: 9d57801025bb9c54092287fc8d17cf00, type: 2}
     amount: 2
   - groceryType: {fileID: 11400000, guid: d607584dfaff74c418e4b044d1b02f7e, type: 2}
-    amount: 2
+    amount: -75
   legislatureStack: []
   phoneTarget: 0
   BombPressCount: 0
@@ -30,5 +30,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: Chom
-  timeTillAngry: 50
-  angryDamagePerSecond: 50
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

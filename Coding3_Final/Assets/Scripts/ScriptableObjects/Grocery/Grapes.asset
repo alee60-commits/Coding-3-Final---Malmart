@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Grapes
   m_EditorClassIdentifier: Assembly-CSharp::GroceryData
   groceryName: Grapes
-  price: 2
-  image: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
+  price: 1
+  image: {fileID: 21300000, guid: bb4907e824c46d540b4dbdc3a8585f4c, type: 3}

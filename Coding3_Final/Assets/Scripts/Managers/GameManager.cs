@@ -194,6 +194,7 @@ public class GameManager : MonoBehaviour
         GameObject waiter = new GameObject();
         Timer waitTimer = waiter.AddComponent<Timer>();
         waitTimer.SetTimerLength(current.waitTime);
+        Debug.Log(current.npcType);
         waitTimer.onComplete.AddListener(() => NPCCompleted(current.npcType));
         waitTimer.onComplete.AddListener(() => GameObject.Destroy(waiter));
 

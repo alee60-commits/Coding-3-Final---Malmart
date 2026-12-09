@@ -30,5 +30,5 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   NPCFirstNodeName: Rafi
-  timeTillAngry: 50
-  angryDamagePerSecond: 50
+  timeTillAngry: 20
+  angryDamagePerSecond: 0.2

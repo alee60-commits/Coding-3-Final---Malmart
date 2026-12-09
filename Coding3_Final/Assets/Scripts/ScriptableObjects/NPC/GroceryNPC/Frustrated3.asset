@@ -16,7 +16,7 @@ MonoBehaviour:
   CompletionKeys: []
   waitTime: 0
   npcType: 0
-  NPCName: 
+  NPCName: Fernando
   NPCImage: {fileID: 0}
   groceryList: []
   legislatureStack: []
@@ -25,6 +25,6 @@ MonoBehaviour:
   OnComplete:
     m_PersistentCalls:
       m_Calls: []
-  NPCFirstNodeName: 
-  timeTillAngry: 0
-  angryDamagePerSecond: 0
+  NPCFirstNodeName: Frustrated_Customer3
+  timeTillAngry: 12
+  angryDamagePerSecond: 0.1

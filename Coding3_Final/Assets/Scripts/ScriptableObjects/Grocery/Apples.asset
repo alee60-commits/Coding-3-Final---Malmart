@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Apples
   m_EditorClassIdentifier: Assembly-CSharp::GroceryData
   groceryName: Apple
-  price: 2.5
-  image: {fileID: 21300000, guid: 9fabd746afc92a74eb816905a4e953e6, type: 3}
+  price: 1
+  image: {fileID: 21300000, guid: d3f2b867e1148d14ea64c25c4b5368f6, type: 3}
