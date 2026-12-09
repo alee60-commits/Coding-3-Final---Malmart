@@ -2577,6 +2577,22 @@ PrefabInstance:
     - target: {fileID: 2958262986446477831, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: m_Sprite
       value: 
+      objectReference: {fileID: 21300000, guid: 3dea8bdb74c427f429c1e0729ce404f9, type: 3}
+    - target: {fileID: 2958262986446477831, guid: 52571f68872914e24837210513edea1d, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2958262986446477831, guid: 52571f68872914e24837210513edea1d, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2958262986446477831, guid: 52571f68872914e24837210513edea1d, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2958262986446477831, guid: 52571f68872914e24837210513edea1d, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2958262986520364887, guid: 52571f68872914e24837210513edea1d, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2980,10 +2996,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   groceryGame:
     GroceryTimeline:
-    - {fileID: 11400000, guid: 661cca127568e7b4ab3b771ccbd8b299, type: 2}
-    - {fileID: 11400000, guid: fdd34610bde623c45a22baafcfc4dd23, type: 2}
     - {fileID: 11400000, guid: 563c5d4d08a4caf46b7f924b396d51f7, type: 2}
-    - {fileID: 11400000, guid: 661cca127568e7b4ab3b771ccbd8b299, type: 2}
     - {fileID: 11400000, guid: 2e5abdbc05f6a634e8d13bf7ca0903eb, type: 2}
     - {fileID: 11400000, guid: b203d03a76d4f4947a2a806d2a42eb6b, type: 2}
     - {fileID: 11400000, guid: 197b4a09ed0ad5e4b90bb8cf0a989dff, type: 2}
