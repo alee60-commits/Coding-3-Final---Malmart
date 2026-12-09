@@ -5,6 +5,6 @@ using UnityEngine;
 public class GroceryData : ScriptableObject
 {
     public string groceryName;
-    public float price;
+    public float price = 1;
     public Sprite image;
 }

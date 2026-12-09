@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Bananas
   m_EditorClassIdentifier: Assembly-CSharp::GroceryData
   groceryName: Banana
-  price: 0.2
-  image: {fileID: 21300000, guid: 914fed1240d8a3d4ebee691ac86beefa, type: 3}
+  price: 1
+  image: {fileID: 21300000, guid: 61a7c464bce8e11449058525b0a1f135, type: 3}
